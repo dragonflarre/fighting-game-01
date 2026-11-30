@@ -1,0 +1,32 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0714;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #f5e9d0;
+}
+
+#wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 10px;
+  text-align: center;
+}
+
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #14092b;
+  border: 3px solid #ffb347;
+  border-radius: 10px;
+  box-shadow: 0 0 32px rgba(255, 140, 40, 0.35);
+  outline: none;
+}
+
+#hint {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d8c9a8;
+}
